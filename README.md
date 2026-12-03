@@ -91,26 +91,26 @@ Both commands completed successfully. Manual testing covered Toronto, London, Ne
 
 Current weather for Toronto, Canada, showing broken clouds, temperature, feels-like temperature, observed minimum and maximum temperatures, and detailed measurements.
 
-![Toronto weather dashboard](screenshots/01_toronto.webp)
+![Toronto weather dashboard](screenshots/01_toronto.png)
 
 ### London weather dashboard
 
 Searching for London, United Kingdom, returns mist and automatically applies the night theme.
 
-![London weather dashboard](screenshots/02_london.webp)
+![London weather dashboard](screenshots/02_london.png)
 
 ### New York weather dashboard
 
 Searching for New York, United States, displays clear sky conditions and the sunny theme.
 
-![New York weather dashboard](screenshots/03_new_york.webp)
+![New York weather dashboard](screenshots/03_new_york.png)
 
 
 ### Invalid city search
 
 An invalid city name produces the message “City not found. Please try again.”
 
-![Invalid city search](screenshots/05_invalid_city.webp)
+![Invalid city search](screenshots/05_invalid_city.png)
 
 
 ## Notes
