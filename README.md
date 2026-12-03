@@ -5,6 +5,15 @@ COMP3123 Lab Test 2
 Student: Bakim Boadu  
 Student ID: 101436656
 
+
+## Live Deployment
+
+The Weather App is hosted on Vercel.
+
+- Live Application: https://101436656-comp3123-labtest2.vercel.app
+- GitHub Repository: https://github.com/boadu-comp/101436656_comp3123_labtest2
+
+
 ## Project Description
 
 A React weather application that displays current weather information for a searched city. Toronto is loaded by default. The weather information is retrieved from OpenWeatherMap using Axios and RxJS.
