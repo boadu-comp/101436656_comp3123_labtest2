@@ -18,10 +18,46 @@
 }
 
 .weather-card p {
-  text-transform: capitalize;
+  text-transform: none;
 }
 
 .weather-details {
   margin-top: 20px;
   text-align: left;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 12px 25px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #125ca1;
+}
+
+.error {
+  color: #c62828;
+  background-color: #ffebee;
+  padding: 15px;
+  border-radius: 8px;
 }
