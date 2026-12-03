@@ -8,7 +8,6 @@ function SearchBar({ onSearch }) {
 
     if (city.trim()) {
       onSearch(city.trim());
-      setCity("");
     }
   }
 

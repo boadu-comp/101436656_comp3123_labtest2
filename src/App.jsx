@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import axios from "axios";
 import { from } from "rxjs";
@@ -59,15 +58,32 @@ function App() {
 
   return (
     <div className="app">
-      <h1>Weather App</h1>
+      <h1>🌤️ Weather App</h1>
+
+      <p className="subtitle">
+        Check current weather conditions around the world.
+      </p>
 
       <SearchBar onSearch={handleSearch} />
 
-      {loading && <p>Loading weather...</p>}
+      {loading && (
+        <p className="loading">Loading weather...</p>
+      )}
 
       {error && <p className="error">{error}</p>}
 
       {weather && <WeatherCard weather={weather} />}
+
+      <footer>
+        Weather data provided by{" "}
+        <a
+          href="https://openweathermap.org/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          OpenWeatherMap
+        </a>
+      </footer>
     </div>
   );
 }
